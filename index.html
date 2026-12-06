@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lawrence D. Sandot | IT Lecturer &amp; Full-Stack Developer</title>
+    <meta name="description" content="Portfolio of Lawrence D. Sandot, an IT Lecturer and Full-Stack Developer in Lakewood, Zamboanga del Sur, building local-first AI tools, offline-first PWAs, and secure web applications.">
+    <meta name="author" content="Lawrence D. Sandot">
+    <meta name="theme-color" content="#0b0f19">
+
+    <!-- Open Graph / social sharing -->
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Lawrence D. Sandot | IT Lecturer &amp; Full-Stack Developer">
+    <meta property="og:description" content="Local-first AI tools, offline-first PWAs, and secure full-stack systems — built by an IT lecturer in Zamboanga del Sur.">
+    <meta property="og:site_name" content="Lawrence D. Sandot">
+    <meta property="og:image" content="assets/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Lawrence D. Sandot | IT Lecturer &amp; Full-Stack Developer">
+    <meta name="twitter:description" content="Local-first AI tools, offline-first PWAs, and secure full-stack systems.">
+    <meta name="twitter:image" content="assets/og-image.png">
+
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/animejs@4/lib/anime.iife.min.js" defer></script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Lawrence D. Sandot",
+      "jobTitle": "IT Lecturer & Full-Stack Developer",
+      "email": "mailto:lawrencesandot9@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Lakewood",
+        "addressRegion": "Zamboanga del Sur",
+        "addressCountry": "PH"
+      },
+      "worksFor": {
+        "@type": "CollegeOrUniversity",
+        "name": "J.H. Cerilles State College"
+      },
+      "sameAs": ["https://github.com/lawrencesandot9-dot"]
+    }
+    </script>
+</head>
+<body>
+    <header class="container">
+        <nav aria-label="Primary">
+            <a class="logo" href="#top" aria-label="Lawrence D. Sandot — home">LS.</a>
+            <div class="nav-links">
+                <a href="#projects">Projects</a>
+                <a href="#services">Services</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section id="hero" class="container split">
+            <div class="hero-content">
+                <p class="status-pill stagger-item">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    Open to freelance &amp; teaching opportunities
+                </p>
+                <h1 class="stagger-item">Lawrence D. Sandot</h1>
+                <h2 class="stagger-item">IT Lecturer &amp; Full-Stack Developer</h2>
+                <p class="stagger-item">I teach information technology at J.H. Cerilles State College and build local-first AI tools, offline-first applications, and secure full-stack systems — often straight from a phone running Termux.</p>
+                <p class="hero-meta stagger-item">Lakewood, Zamboanga del Sur, Philippines · PHT (UTC+8)</p>
+                <div class="hero-actions stagger-item">
+                    <a href="#projects" class="btn">View my work</a>
+                    <a href="mailto:lawrencesandot9@gmail.com" class="btn btn-secondary">Get in touch</a>
+                </div>
+            </div>
+            <div class="hero-visual stagger-item">
+                <div class="terminal" role="img" aria-label="Terminal window running a Python script that initializes a local AI model">
+                    <div class="terminal-header">
+                        <span class="dot red" aria-hidden="true"></span>
+                        <span class="dot yellow" aria-hidden="true"></span>
+                        <span class="dot green" aria-hidden="true"></span>
+                        <span class="terminal-title">python3 nexus_agent.py --mode auto</span>
+                    </div>
+                    <div class="terminal-body">
+                        <code id="terminal-code">
+<span class="comment"># Initializing FreeLLMAPI Gateway...</span>
+<span class="keyword">import</span> nexus_core
+
+<span class="keyword">class</span> <span class="class">NexusAgent</span>:
+    <span class="keyword">def</span> <span class="func">__init__</span>(self, mode):
+        self.mode = mode
+        print(<span class="string">f"Nexus initializing in {self.mode} mode..."</span>)
+
+<span class="comment"># Starting routing engine...</span>
+agent = NexusAgent(mode=<span class="string">"auto"</span>)
+                        </code>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="container">
+            <p class="section-kicker">Selected work</p>
+            <h3 class="section-title stagger-card-item">Projects</h3>
+            <p class="section-lede stagger-card-item">Five systems I designed and shipped end to end — from a local AI workspace to an offline Android RPG. Open a card for the problem, the build, and the result.</p>
+            <div class="project-grid">
+                <div class="project-card stagger-card-item" data-project="nexus" role="button" tabindex="0" aria-haspopup="dialog">
+                    <h4>Nexus (Local AI Agent Workspace)</h4>
+                    <p>A PIN-protected Flask workspace that routes prompts through a local LLM gateway, streams responses, and runs terminal tools — with agent and system telemetry.</p>
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>Flask</span>
+                        <span>AI</span>
+                        <span>Termux</span>
+                    </div>
+                </div>
+                <div class="project-card stagger-card-item" data-project="vl-notifier" role="button" tabindex="0" aria-haspopup="dialog">
+                    <h4>VL Notifier (Offline-First PWA)</h4>
+                    <p>An installable app for lecturers that stores schedules and reminders locally, then keeps working with no connection using IndexedDB and service workers.</p>
+                    <div class="tags">
+                        <span>JavaScript</span>
+                        <span>IndexedDB</span>
+                        <span>Service Workers</span>
+                        <span>PWA</span>
+                    </div>
+                </div>
+                <div class="project-card stagger-card-item" data-project="zellie-fleurs" role="button" tabindex="0" aria-haspopup="dialog">
+                    <h4>Zellie Fleurs (E-Commerce &amp; Admin)</h4>
+                    <p>A secure PHP 8 and SQLite floral boutique with storefront, cart, checkout, order tracking, and an admin studio — backed by 140+ automated checks.</p>
+                    <div class="tags">
+                        <span>PHP 8</span>
+                        <span>SQLite</span>
+                        <span>Security</span>
+                        <span>Testing</span>
+                    </div>
+                </div>
+                <div class="project-card stagger-card-item" data-project="emberkeep" role="button" tabindex="0" aria-haspopup="dialog">
+                    <h4>Emberkeep (Mobile RPG)</h4>
+                    <p>A fully offline, turn-based dungeon crawler with class-specific skills, endless mode, and a custom combat engine. Built with Vanilla JS and packaged as a native Android APK.</p>
+                    <div class="tags">
+                        <span>HTML5</span>
+                        <span>JavaScript</span>
+                        <span>Anime.js</span>
+                        <span>Game Dev</span>
+                        <span>Android APK</span>
+                    </div>
+                </div>
+                <div class="project-card project-card--center stagger-card-item" data-project="flashgenius" role="button" tabindex="0" aria-haspopup="dialog">
+                    <h4>FlashGenius (AI Study App)</h4>
+                    <p>A mobile-first Flet app that turns PDFs, slides, spreadsheets, and images into multiple-choice, true/false, or identification flashcards through a local LLM.</p>
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>Flet</span>
+                        <span>AI</span>
+                        <span>Document Parsing</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="container">
+            <p class="section-kicker">What I do</p>
+            <h3 class="section-title">Services</h3>
+            <p class="section-lede">I take on both teaching roles and focused freelance builds. Every engagement starts with the problem, not the stack.</p>
+            <div class="services-grid">
+                <article class="service-card">
+                    <span class="service-index" aria-hidden="true">01</span>
+                    <h4>Full-Stack Web Applications</h4>
+                    <p>PHP 8, Python/Flask, and vanilla JavaScript with SQLite or MySQL — secure authentication, server-side validation, and tested flows.</p>
+                </article>
+                <article class="service-card">
+                    <span class="service-index" aria-hidden="true">02</span>
+                    <h4>AI &amp; Local-First Tools</h4>
+                    <p>LLM gateways, agent dashboards, and document-to-study-material pipelines that can run on your own hardware instead of a cloud account.</p>
+                </article>
+                <article class="service-card">
+                    <span class="service-index" aria-hidden="true">03</span>
+                    <h4>Offline-First PWAs</h4>
+                    <p>Service workers, IndexedDB, and installable manifests built for low-connectivity environments where the app still has to work.</p>
+                </article>
+                <article class="service-card">
+                    <span class="service-index" aria-hidden="true">04</span>
+                    <h4>Teaching &amp; Technical Training</h4>
+                    <p>BSIT coursework, web development fundamentals, and project-based instruction that connects theory to working software.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="experience" class="container">
+            <p class="section-kicker">Background</p>
+            <h3 class="section-title">Experience</h3>
+            <div class="timeline">
+                <article class="timeline-item">
+                    <p class="timeline-period">Present</p>
+                    <h4>Visiting Lecturer</h4>
+                    <p class="timeline-org">J.H. Cerilles State College</p>
+                    <p>Teaching information technology and computer science courses while continuing to design and ship production software.</p>
+                </article>
+                <article class="timeline-item">
+                    <p class="timeline-period">Education</p>
+                    <h4>BS Information Technology</h4>
+                    <p class="timeline-org">Bachelor of Science in Information Technology</p>
+                    <p>Graduated with a focus on software development, databases, and systems administration.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="skills" class="container">
+            <p class="section-kicker">Toolkit</p>
+            <h3 class="section-title">Skills</h3>
+            <div class="skill-tags">
+                <span class="tag">Python</span>
+                <span class="tag">PHP 8</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Flask</span>
+                <span class="tag">Flet</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">IndexedDB</span>
+                <span class="tag">Service Workers</span>
+                <span class="tag">REST APIs</span>
+                <span class="tag">Linux / Termux</span>
+                <span class="tag">IoT</span>
+                <span class="tag">Cybersecurity</span>
+            </div>
+        </section>
+
+        <section id="contact" class="container">
+            <div class="contact-panel">
+                <p class="section-kicker">Contact</p>
+                <h3 class="section-title">Let's build something.</h3>
+                <p>Have a project, a teaching opportunity, or a role in mind? Email is the fastest way to reach me.</p>
+                <div class="contact-actions">
+                    <a class="btn" href="mailto:lawrencesandot9@gmail.com">lawrencesandot9@gmail.com</a>
+                    <a class="btn btn-secondary" href="https://github.com/lawrencesandot9-dot" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <!-- Add your Facebook profile URL here once ready:
+                    <a class="btn btn-secondary" href="https://www.facebook.com/YOUR_PROFILE" target="_blank" rel="noopener noreferrer">Facebook</a>
+                    -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="container">
+        <div>
+            <p>&copy; 2026 Lawrence D. Sandot</p>
+            <p class="footer-location">Lakewood, Zamboanga del Sur, Philippines</p>
+        </div>
+        <div class="footer-links">
+            <a href="https://github.com/lawrencesandot9-dot" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="mailto:lawrencesandot9@gmail.com">Email</a>
+        </div>
+    </footer>
+
+    <div id="modal" class="modal-overlay" aria-hidden="true">
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <button type="button" class="modal-close" aria-label="Close project details">&times;</button>
+            <div id="modal-body">
+                <!-- Content injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js" defer></script>
+</body>
+</html>
